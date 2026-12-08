@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @ruizr
-- 👀 I’m interested in Python, C#, R and data processing/transformation and optimization (faster or less code)
-- 🌱 I’m always learning Python, ML modules, C# and R
-- 💞️ I’m looking to collaborate on any project that I can help
-- 📫 How to reach me: rodrigo.ruiz.rr|at|gmail.com or https://www.linkedin.com/in/jrruiz/
+- 💻 **Focus:** Data processing, ETL/transformation, and code optimization (writing cleaner, faster, and leaner code).
+- 🛠️ **Core Stack:** Python, C#, and R.
+- 🌱 **Currently exploring:** Machine Learning ecosystems and performance tuning across Python, C#, and R.
+- 🤝 **Collaboration:** Open to contributing to open-source projects, data pipelines, or optimization challenges where I can add value.
+- 📫 **Get in touch:** [LinkedIn](https://www.linkedin.com/in/jrruiz/) | `rodrigo.ruiz.rr@gmail.com`
 
 <!---
 ruizr/ruizr is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
